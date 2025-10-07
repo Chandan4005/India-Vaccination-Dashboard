@@ -1,70 +1,81 @@
-# Getting Started with Create React App
+# India Vaccination Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project is an interactive India Vaccination Dashboard built with React and Recharts. It displays vaccination data by state on an India SVG map alongside a bar chart for the top vaccinated states. The dashboard highlights and synchronizes state selections between the map and chart for easy visualization.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- Interactive India map with states colored based on vaccination percentage
+- Bar chart showing top 6 states by vaccination percent
+- Hover effects sync between map and bar chart
+- Modern, sleek, responsive design with card layout
+- Tooltips display detailed vaccination data
+- Color gradient legend
 
-### `npm start`
+## Demo
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Access the live hosted dashboard at:  
+https://india-vaccination-dashboard-lac.vercel.app/
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
 
-### `npm test`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Installation
 
-### `npm run build`
+1. Clone the repository  
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+git clone https://github.com/your-username/india-vaccination-dashboard.git
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+2. Navigate to the project directory
 
-### `npm run eject`
+cd india-vaccination-dashboard
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+3. Install dependencies
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+npm install
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-## Learn More
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+4. Start the development server
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+npm start
 
-### Code Splitting
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+The app will be running at [http://localhost:3000](http://localhost:3000).
 
-### Analyzing the Bundle Size
+## Build
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+To create a production build, run:
 
-### Making a Progressive Web App
+npm run build
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
 
-### Advanced Configuration
+The build will be saved in the `build/` directory.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## Deployment
 
-### Deployment
+This project is configured to deploy easily to [Vercel](https://vercel.com/):
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+- Push your branch to GitHub
+- Import your repository in Vercel
+- Vercel automatically builds and hosts the app
 
-### `npm run build` fails to minify
+## Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+src/
+├── components/
+│ └── IndiaMap.jsx # Main dashboard component with map and bar chart
+├── data/
+│ └── vaccinationData.js # Vaccination data by state
+├── App.js # Entry point rendering the dashboard
+├── index.js # React app bootstrap
+
+
+## Technologies Used
+
+- React
+- Recharts
+- JavaScript (ES6+)
+- CSS (inline styles)
+
+## License
